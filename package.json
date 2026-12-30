@@ -1,0 +1,14 @@
+{
+  "name": "benchcall",
+  "version": "0.1.0",
+  "description": "A phone line for people whose hands are busy in the lab. Built on Twilio ConversationRelay.",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env src/server.js",
+    "test": "node --test",
+    "call": "node sim/call.js"
+  },
+  "dependencies": { "ws": "^8.18.0" }
+}
